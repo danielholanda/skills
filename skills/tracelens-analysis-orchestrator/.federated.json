@@ -2,9 +2,9 @@
   "source": "amd-agi-tracelens",
   "repo": "AMD-AGI/TraceLens",
   "ref": "main",
-  "commit": "384c362cb0e174ddf4e533e67ae74df30a849dc6",
+  "commit": "5b44f45f4d83a9ff7650a98e26f320075a88e9b3",
   "path": "TraceLens/Agent/Analysis/skills/analysis-orchestrator",
   "license": "MIT",
-  "content_hash": "4512aa32eaa2dfba01c3e28cd90d4ac83575d350e36a4890c7e70126e35314db",
-  "imported_at": "2026-09-08T06:43:21Z"
+  "content_hash": "296efdc4dad9233b5229a377575b94b4256e7dac1b5a0832083a81d08423c86e",
+  "imported_at": "2026-12-26T12:58:06Z"
 }
